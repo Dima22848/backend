@@ -81,6 +81,13 @@ class CustomUser(AbstractUser):
 
     objects = CustomUserManager()
 
+    @property
+    def image_url(self):
+        """Возвращает ссылку на аватар или дефолтное изображение"""
+        if self.image and default_storage.exists(self.image.name):
+            return self.image.url
+        return settings.STATIC_URL + "images/default-avatar.png"
+
     friends = models.ManyToManyField(
         'self',
         symmetrical=True,
