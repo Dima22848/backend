@@ -197,10 +197,12 @@ CORS_ALLOW_CREDENTIALS = True  # Разрешить передачу куки
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:3000",  # Адрес фронтенда
     "http://127.0.0.1:3000",
+    "https://frontend-jet-phi-52.vercel.app"
 ]
 CSRF_TRUSTED_ORIGINS = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
+    "https://frontend-jet-phi-52.vercel.app"
 ]
 
 REST_FRAMEWORK = {
@@ -209,7 +211,7 @@ REST_FRAMEWORK = {
     ],
 }
 
-ALLOWED_HOSTS = ["alcoland-django-react.onrender.com", "localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["alcoland-django-react.onrender.com", "localhost", "127.0.0.1", "frontend-jet-phi-52.vercel.app"]
 
 
 CELERY_BROKER_URL = 'redis://redis:6379/0'
